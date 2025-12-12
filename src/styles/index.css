@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Personaliza estos colores según la marca del cliente */
+  --primary: 37 99% 55%; /* Naranja ejemplo */
+  --secondary: 222 47% 11%; /* Azul oscuro ejemplo */
+  --background: 255 255 255;
+  --text-main: 55 65 81;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-gray-700 font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold text-gray-900 tracking-tight;
+  }
+}
